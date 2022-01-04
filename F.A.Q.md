@@ -1,5 +1,5 @@
-**Q:** What`s the opencart version?
-**A:** All modules/fixes/optimizations fits perfectly with OC 3.0.X.X
+**Q:** What`s the opencart version? <br>
+**A:** All modules/fixes/optimizations fits perfectly with OC 3.0.X.X <br><br>
 
 **Q:** Some file don`t work for me.
 **A:** It`s based on your opencart version. I use a friendly version of opencart, maybe I`ll make it public at some point. 
